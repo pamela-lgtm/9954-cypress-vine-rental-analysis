@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rental Analysis — 9954 Cypress Vine Dr | Verandah Properties</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --teal:#008C82; --teal-dk:#00675F; --gold:#C9A227; --ink:#1F1F1F; --bold:#0F0F0F; --muted:#5A5651; --bg:#F7F6F3; --card:#FFFFFF; --line:#E6E2DA; --tint:#EEF6F5; --gold-tint:#FBF6E6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'Jost',Helvetica,Arial,sans-serif; font-weight:400; font-size:16.5px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .page { max-width:860px; margin:0 auto; padding:32px 16px 48px; }
+  .card { background:var(--card); border-radius:10px; overflow:hidden; border-top:4px solid var(--teal); }
+  .body { padding:40px 48px 36px; }
+  .eyebrow { font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal); font-weight:500; }
+  h1 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:42px; line-height:1.1; margin:6px 0 4px; color:var(--bold); }
+  .sub { color:var(--muted); font-size:15px; margin-bottom:26px; }
+  h2 { font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:27px; line-height:1.2; margin:34px 0 10px; color:var(--teal-dk); }
+  p { margin:0 0 14px; }
+  b, strong { font-weight:600; color:var(--bold); }
+  ul { margin:0 0 16px; padding-left:22px; } li { margin-bottom:7px; }
+  .rec { background:var(--teal); color:#fff; border-radius:10px; padding:24px 26px; margin:4px 0 24px; }
+  .rec .lbl { font-size:13px; letter-spacing:0.08em; text-transform:uppercase; opacity:0.85; }
+  .rec .price { font-family:'Cormorant Garamond',Georgia,serif; font-size:54px; font-weight:600; line-height:1; margin:6px 0 8px; }
+  .rec .steps { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+  .rec .step { background:rgba(255,255,255,0.14); border-radius:8px; padding:9px 14px; font-size:14.5px; }
+  .rec .step b { color:#fff; }
+  .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:0 0 8px; }
+  .fact { background:var(--tint); border-radius:8px; padding:10px 14px; }
+  .fact .k { font-size:12px; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); }
+  .fact .v { font-weight:600; color:var(--bold); }
+  .callout { background:var(--gold-tint); border-left:3px solid var(--gold); border-radius:6px; padding:14px 18px; margin:6px 0 18px; }
+  .scroll { overflow-x:auto; margin:10px 0 6px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; min-width:680px; }
+  th { text-align:left; font-weight:600; color:var(--bold); border-bottom:2px solid var(--teal); padding:8px 8px; white-space:nowrap; }
+  td { border-bottom:1px solid var(--line); padding:8px 8px; vertical-align:top; }
+  td.num, th.num { text-align:right; white-space:nowrap; }
+  tr.subj td { background:var(--tint); font-weight:600; }
+  tr.grp td { background:#F2F0EB; font-weight:600; color:var(--teal-dk); font-size:13px; letter-spacing:0.04em; text-transform:uppercase; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:20px; background:var(--tint); color:var(--teal-dk); font-weight:500; }
+  .tag.warn { background:var(--gold-tint); color:#7A5F0E; }
+  details { border:1px solid var(--line); border-radius:8px; margin:12px 0; }
+  summary { cursor:pointer; padding:12px 16px; font-weight:600; color:var(--teal-dk); list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::before { content:"+ "; font-weight:600; }
+  details[open] summary::before { content:"– "; }
+  details .inner { padding:2px 16px 14px; }
+  .note { font-size:13.5px; color:var(--muted); }
+  .summary-box { background:var(--tint); border-radius:10px; padding:20px 24px; margin-top:30px; }
+  .sign { margin-top:28px; padding-top:18px; border-top:1px solid var(--line); }
+  .sign .name { font-family:'Cormorant Garamond',Georgia,serif; font-size:23px; font-weight:600; color:var(--bold); }
+  .sign .role { font-size:14px; color:var(--muted); }
+  footer { text-align:center; font-size:13px; color:var(--muted); padding:20px 16px 0; line-height:1.6; }
+  footer .tag2 { color:var(--teal); font-weight:500; }
+  .disc { font-size:12px; color:var(--muted); margin-top:18px; }
+  @media (max-width:640px) { .body { padding:28px 20px 26px; } h1 { font-size:34px; } .rec .price { font-size:44px; } }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="card">
+<div class="body">
+
+  <div class="eyebrow">Rental Analysis</div>
+  <h1>9954 Cypress Vine Drive</h1>
+  <div class="sub">NorthLake Park · Lake Nona · Orlando, FL 32827 · Prepared December 2, 2026</div>
+
+  <div class="rec">
+    <div class="lbl">Recommended launch price</div>
+    <div class="price">$2,850<span style="font-size:22px; font-weight:500;"> / month</span></div>
+    <div>Priced just under what the home supports, so we can generate enough interest to choose a well-qualified resident quickly.</div>
+    <div class="steps">
+      <div class="step">Day-5 checkpoint: <b>$2,750</b></div>
+      <div class="step">Next step if needed: <b>$2,650</b></div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><div class="k">Layout</div><div class="v">4 bed / 3 bath</div></div>
+    <div class="fact"><div class="k">Size</div><div class="v">2,591 sq ft</div></div>
+    <div class="fact"><div class="k">Built</div><div class="v">2004</div></div>
+    <div class="fact"><div class="k">Garage</div><div class="v">2-car</div></div>
+    <div class="fact"><div class="k">Floors</div><div class="v">Hard floors, carpet in bedrooms</div></div>
+    <div class="fact"><div class="k">Kitchen</div><div class="v">Original wood cabinetry</div></div>
+    <div class="fact"><div class="k">Condition</div><div class="v">Clean and well kept</div></div>
+    <div class="fact"><div class="k">Leasing</div><div class="v">Unfurnished</div></div>
+  </div>
+
+  <h2>Our goal for this home</h2>
+  <p>We want your home leased to a well-qualified resident within 21 days of launch. Every number in this analysis is chosen with that goal in mind.</p>
+
+  <h2>What the market shows</h2>
+  <p>We compared your home with four-bedroom homes of similar size and age that leased, went pending, or are still on the market in Lake Nona since August. Leased results ranged from <b>$2,650 to $3,500</b>.</p>
+  <p>After adjusting each comparable to match your home, the results point to a value of about <b>$2,900</b> a month. The two homes in your own community, Morningside at NorthLake Park, show both sides of the market:</p>
+  <ul>
+    <li><b>9516 Piccadilly Sky Way</b> leased at $3,500 in October. It had just been updated with new vinyl plank flooring and new lighting, and lawn care was included in the rent. It still took 55 days and a $300 reduction to lease.</li>
+    <li><b>9540 Piccadilly Sky Way</b> opened at $3,670 in October and has been reduced eight times. It is still unleased at $3,185 after 56 days.</li>
+  </ul>
+  <div class="callout">
+    <b>The homes that leased quickly were priced right from the start.</b> 10074 Iverson Drive in Nona Crest leased in 27 days at $3,000, almost exactly its asking price. The homes that started high spent two months or more on the market and ended up lower anyway.
+  </div>
+  <p>Timing matters too. We are now in the holiday season, the slowest stretch of the leasing year, when most renters want to already be settled rather than searching. Owners who could not sell are also turning their homes into rentals, and two other homes on Cypress Vine Drive have been on the sale market for more than 60 days. Any of them could join the rental market and compete directly with yours.</p>
+
+  <details>
+    <summary>See all comparable rentals</summary>
+    <div class="inner">
+      <div class="scroll">
+      <table>
+        <tr><th>Address</th><th>Community</th><th>Status</th><th class="num">Rent</th><th class="num">Sq ft</th><th class="num">Built</th><th>Floors</th><th class="num">Days</th></tr>
+        <tr class="subj"><td>9954 Cypress Vine Dr (your home)</td><td>NorthLake Park</td><td>—</td><td class="num">$2,850 rec.</td><td class="num">2,591</td><td class="num">2004</td><td>Hard floors, carpet in bedrooms</td><td class="num">—</td></tr>
+        <tr><td>9516 Piccadilly Sky Way</td><td>Morningside / NorthLake Park</td><td>Leased 10/17</td><td class="num">$3,500</td><td class="num">2,411</td><td class="num">2006</td><td>New vinyl plank and laminate throughout</td><td class="num">55</td></tr>
+        <tr><td>10074 Iverson Dr</td><td>Nona Crest (gated)</td><td>Leased 11/1</td><td class="num">$3,000</td><td class="num">2,555</td><td class="num">2005</td><td>New flooring</td><td class="num">27</td></tr>
+        <tr><td>8107 Northlake Pkwy</td><td>Waters Edge (gated)</td><td>Leased 10/1</td><td class="num">$2,750</td><td class="num">2,432</td><td class="num">2010</td><td>Tile throughout</td><td class="num">79</td></tr>
+        <tr><td>10102 Caroline Park Dr</td><td>East Park</td><td>Pending 11/16</td><td class="num">$2,650</td><td class="num">2,787</td><td class="num">2005</td><td>—</td><td class="num">74</td></tr>
+        <tr><td>9540 Piccadilly Sky Way</td><td>Morningside / NorthLake Park</td><td><span class="tag warn">Unleased</span></td><td class="num">$3,185</td><td class="num">2,422</td><td class="num">2006</td><td>—</td><td class="num">56</td></tr>
+      </table>
+      </div>
+      <p class="note">8107 Northlake Pkwy includes lawn care, internet and a YMCA membership in its rent. 9516 Piccadilly Sky Way includes lawn care. 9540 Piccadilly Sky Way has 2.5 baths, and its posted rent includes about $30 a month in required fees. Leases and pendings from August through December 2, 2026, plus the current active listing.</p>
+    </div>
+  </details>
+
+  <h2>How we adjusted the comparables</h2>
+  <p>No two homes are identical, so we adjusted each comparable up or down to match your home:</p>
+  <ul>
+    <li><b>Size:</b> $0.60 for each square foot of difference.</li>
+    <li><b>Age:</b> $10 for each year of difference in when the home was built.</li>
+    <li><b>Recent updates:</b> $100 less where a comparable had just been updated with new flooring and paint. Your home is clean and well kept, with nice original wood cabinetry, but it has not had a recent update.</li>
+    <li><b>Bedroom flooring:</b> $75 less where a comparable has hard floors throughout. Renters choose hard floors over carpet almost every time.</li>
+    <li><b>Services included in rent:</b> $75 less for included lawn care, and $150 less where lawn care, internet and a gym membership were all included. Those homes collect the same rent but give the resident more for it.</li>
+  </ul>
+
+  <details>
+    <summary>See the adjustment for each comparable</summary>
+    <div class="inner">
+      <div class="scroll">
+      <table>
+        <tr><th>Address</th><th class="num">Rent</th><th class="num">Size</th><th class="num">Age</th><th class="num">Updates</th><th class="num">Floors</th><th class="num">Services</th><th class="num">Adjusted</th></tr>
+        <tr><td>9516 Piccadilly Sky Way (weighted 2×)</td><td class="num">$3,500</td><td class="num">+$108</td><td class="num">−$20</td><td class="num">−$100</td><td class="num">−$75</td><td class="num">−$75</td><td class="num"><b>$3,338</b></td></tr>
+        <tr><td>10074 Iverson Dr</td><td class="num">$3,000</td><td class="num">+$22</td><td class="num">−$10</td><td class="num">−$100</td><td class="num">—</td><td class="num">—</td><td class="num"><b>$2,912</b></td></tr>
+        <tr><td>8107 Northlake Pkwy</td><td class="num">$2,750</td><td class="num">+$95</td><td class="num">−$60</td><td class="num">—</td><td class="num">−$75</td><td class="num">−$150</td><td class="num"><b>$2,560</b></td></tr>
+        <tr><td>10102 Caroline Park Dr</td><td class="num">$2,650</td><td class="num">−$118</td><td class="num">−$10</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num"><b>$2,522</b></td></tr>
+      </table>
+      </div>
+      <p class="note">Weighted average: $2,934. We counted 9516 Piccadilly Sky Way twice because it is in your own community. The active listing at 9540 Piccadilly Sky Way is not included in these figures, because an asking price is not a result.</p>
+    </div>
+  </details>
+
+  <h2>Why we recommend $2,850</h2>
+  <p>A listing price is a marketing decision, not a valuation. Your home supports about $2,900 to $2,950, and we recommend launching a little below that at <b>$2,850</b> for three reasons:</p>
+  <ul>
+    <li><b>Speed is the goal.</b> Leasing within 21 days in December means standing out from every other home on the market, not matching them. The renters still searching this time of year want to move quickly, and they choose the homes that stand out on price.</li>
+    <li><b>The competition is growing.</b> Owners who cannot sell keep adding rentals, including possibly on your own street. Listing high and reducing later means reducing into more competition than we started with.</li>
+    <li><b>Vacancy is the most expensive expense.</b> One empty month costs $2,850. Holding out for an extra $75 a month would take 38 months to recover a single month of vacancy.</li>
+  </ul>
+  <p>We don't have a crystal ball, just a solid strategy. We will measure interest closely for the first 5 days. If we don't have enough interest to <b>choose</b> a well-qualified resident, we will move to $2,750, and then to $2,650 if needed. Each step is a step, not a floor. Our job is to read the market and respond to it.</p>
+
+  <h2>What works in your favor</h2>
+  <ul>
+    <li><b>Size.</b> At 2,591 square feet, your home is larger than most of the competition.</li>
+    <li><b>Three full baths</b>, where the closest competitor in your community has two and a half.</li>
+    <li><b>Hard flooring in the main living areas</b>, which renters look for first.</li>
+    <li><b>A clean, well-kept home</b> with nice wood cabinetry, so it can be shown and leased without delay.</li>
+    <li><b>A 2-car garage</b> and the NorthLake Park location, close to Medical City, the airport and Lake Nona's employers.</li>
+  </ul>
+  <p>If you are open to it, replacing the bedroom carpet with hard flooring before we launch would help the home lease faster. We are happy to get you a quote.</p>
+
+  <div class="summary-box">
+    <h2 style="margin-top:0;">Summary</h2>
+    <ul style="margin-bottom:0;">
+      <li>Comparable leases, adjusted to match your home, support about <b>$2,900 to $2,950</b> a month.</li>
+      <li>We recommend launching at <b>$2,850</b> to lease your home to a well-qualified resident within 21 days, even in the slow holiday season.</li>
+      <li>If interest is not strong enough by day 5, we step to <b>$2,750</b>, then <b>$2,650</b> if needed.</li>
+      <li>Your home's size, three full baths and clean condition give it an edge over the competition at this price.</li>
+    </ul>
+  </div>
+
+  <div class="sign">
+    <div class="name">Verandah Properties, LLC</div>
+    <div class="role">407-855-0331</div>
+  </div>
+
+  <p class="disc">This is an opinion of rental value based on comparable market data and is not an appraisal. Figures are drawn from Stellar MLS records believed reliable but not guaranteed.</p>
+</div>
+</div>
+<footer>
+  Verandah Properties, LLC &nbsp;|&nbsp; 407-855-0331<br>
+  <span class="tag2">Curating Lake Nona's Finest Rental Portfolio</span>
+</footer>
+</div>
+</body>
+</html>
